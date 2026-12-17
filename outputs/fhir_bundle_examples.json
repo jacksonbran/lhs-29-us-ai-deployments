@@ -1,0 +1,921 @@
+{
+  "G40_007": {
+    "resourceType": "Bundle",
+    "id": "lhs-cycle-G40_007",
+    "type": "collection",
+    "meta": {
+      "profile": [
+        "http://example.org/fhir/StructureDefinition/lhs-learning-cycle-bundle"
+      ]
+    },
+    "identifier": {
+      "system": "urn:lhs:paper_id",
+      "value": "G40_007"
+    },
+    "timestamp": "2026-12-17T20:17:11Z",
+    "entry": [
+      {
+        "fullUrl": "urn:uuid:G40_007_art_v1",
+        "resource": {
+          "resourceType": "PlanDefinition",
+          "id": "G40_007_art_v1",
+          "status": "active",
+          "title": "Asthma-Guidance and Prediction System (A-GPS)",
+          "version": "1.0",
+          "identifier": [
+            {
+              "system": "urn:lhs:paper_id",
+              "value": "G40_007"
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_eval",
+        "resource": {
+          "resourceType": "ResearchStudy",
+          "id": "G40_007_eval",
+          "status": "completed",
+          "title": "A-GPS Pragmatic Stratified RCT",
+          "identifier": [
+            {
+              "system": "https://clinicaltrials.gov",
+              "value": "NCT02865967"
+            }
+          ],
+          "category": [
+            {
+              "text": "RCT_parallel_pragmatic"
+            }
+          ],
+          "period": {
+            "start": "2016-12-13",
+            "end": "2017-12-12"
+          }
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_pub",
+        "resource": {
+          "resourceType": "DocumentReference",
+          "id": "G40_007_pub",
+          "status": "current",
+          "description": "PLOS ONE 2021 A-GPS RCT",
+          "identifier": [
+            {
+              "system": "https://doi.org",
+              "value": "10.1371/journal.pone.0255261"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261",
+                "creation": "2021-08-02"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_site",
+        "resource": {
+          "resourceType": "Location",
+          "id": "G40_007_site",
+          "name": "Mayo Clinic",
+          "status": "active"
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_e1",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_e1",
+          "target": [
+            {
+              "reference": "PlanDefinition/G40_007_art_v1",
+              "display": "subject"
+            }
+          ],
+          "recorded": "1900-01-01T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "develop_validate",
+                "display": "u"
+              }
+            ],
+            "text": ""
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "not found in primary paper (sheet had 1261d prior)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "u"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": ""
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_e2",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_e2",
+          "target": [
+            {
+              "reference": "ResearchStudy/G40_007_eval",
+              "display": "subject"
+            }
+          ],
+          "recorded": "2016-07-08T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "review",
+                "display": "D"
+              }
+            ],
+            "text": "approved"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Mayo Clinic IRB approval (#15-004435)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "day"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:task-G40_007_e2",
+        "resource": {
+          "resourceType": "Task",
+          "id": "task-G40_007_e2",
+          "status": "completed",
+          "intent": "order",
+          "code": {
+            "text": "Governance / IRB / FDA Review"
+          },
+          "businessStatus": {
+            "text": "approved"
+          },
+          "authoredOn": "2016-07-08",
+          "basedOn": [
+            {
+              "reference": "Provenance/G40_007_e2"
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_reg",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_reg",
+          "target": [
+            {
+              "reference": "ResearchStudy/G40_007_eval",
+              "display": "registry_record"
+            }
+          ],
+          "recorded": "2016-07-20T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "register",
+                "display": "D"
+              }
+            ],
+            "text": "registered"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "ClinicalTrials.gov Study First Submitted (146d before start)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "day"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://clinicaltrials.gov/study/NCT02865967"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_e3",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_e3",
+          "target": [
+            {
+              "reference": "PlanDefinition/G40_007_art_v1",
+              "display": "subject"
+            },
+            {
+              "reference": "Location/G40_007_site",
+              "display": "site"
+            }
+          ],
+          "recorded": "2016-12-13T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "deploy_or_start",
+                "display": "D"
+              }
+            ],
+            "text": "started"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Paper RCT start date (Dec 13, 2016)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "day"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_e4",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_e4",
+          "target": [
+            {
+              "reference": "ResearchStudy/G40_007_eval",
+              "display": "subject"
+            }
+          ],
+          "recorded": "2017-12-12T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "evaluation_end",
+                "display": "D"
+              }
+            ],
+            "text": "completed"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Paper RCT end date (Dec 12, 2017)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "day"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_e5",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_e5",
+          "target": [
+            {
+              "reference": "DocumentReference/G40_007_pub",
+              "display": "evidence"
+            }
+          ],
+          "recorded": "2021-08-02T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "disseminate",
+                "display": "D"
+              }
+            ],
+            "text": "published"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "PLOS ONE publication date"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "day"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:G40_007_e6",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "G40_007_e6",
+          "target": [
+            {
+              "reference": "PlanDefinition/G40_007_art_v1",
+              "display": "subject"
+            }
+          ],
+          "recorded": "2026-08-15T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "reassess",
+                "display": "D"
+              }
+            ],
+            "text": "continued"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Follow-on 2026 publication (month midpoint rule)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "month"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://www.sciencedirect.com/science/article/pii/S0027968426000647"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "WCM_PPD_REF": {
+    "resourceType": "Bundle",
+    "id": "lhs-cycle-WCM_PPD_REF",
+    "type": "collection",
+    "meta": {
+      "profile": [
+        "http://example.org/fhir/StructureDefinition/lhs-learning-cycle-bundle"
+      ]
+    },
+    "identifier": {
+      "system": "urn:lhs:paper_id",
+      "value": "WCM_PPD_REF"
+    },
+    "timestamp": "2026-12-17T20:17:11Z",
+    "entry": [
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_art_v2",
+        "resource": {
+          "resourceType": "PlanDefinition",
+          "id": "WCM_PPD_art_v2",
+          "status": "active",
+          "title": "WCM/NYP Postpartum Depression Risk Prediction CDS (v2 debiased)",
+          "version": "2.0",
+          "identifier": [
+            {
+              "system": "urn:lhs:paper_id",
+              "value": "WCM_PPD_REF"
+            }
+          ],
+          "relatedArtifact": [
+            {
+              "type": "derived-from",
+              "display": "WCM_PPD_art_v1 (race removed)"
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_eval",
+        "resource": {
+          "resourceType": "ResearchStudy",
+          "id": "WCM_PPD_eval",
+          "status": "active",
+          "title": "WCM Prospective Cluster RCT (3 OBGYN Clinics)",
+          "identifier": [
+            {
+              "system": "https://clinicaltrials.gov",
+              "value": "NCT06818734"
+            }
+          ],
+          "category": [
+            {
+              "text": "RCT_cluster_clinician"
+            }
+          ],
+          "period": {
+            "start": "2026-04-01"
+          }
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_pub",
+        "resource": {
+          "resourceType": "DocumentReference",
+          "id": "WCM_PPD_pub",
+          "status": "current",
+          "description": "Joly et al. BMJ Open 2026 Protocol",
+          "identifier": [
+            {
+              "system": "https://doi.org",
+              "value": "10.1136/bmjopen-2025-114571"
+            }
+          ],
+          "content": [
+            {
+              "attachment": {
+                "url": "https://doi.org/10.1136/bmjopen-2025-114571",
+                "creation": "2026-05-18"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_site",
+        "resource": {
+          "resourceType": "Location",
+          "id": "WCM_PPD_site",
+          "name": "Weill Cornell Medicine / NYP Lower Manhattan Hospital",
+          "status": "active"
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_e1",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_e1",
+          "target": [
+            {
+              "reference": "PlanDefinition/WCM_PPD_art_v2",
+              "display": "subject"
+            }
+          ],
+          "recorded": "2020-09-15T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "develop_validate",
+                "display": "D"
+              }
+            ],
+            "text": "validated"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "LCP exemplar slide (2020-09 validation)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "month"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://doi.org/10.1016/j.jad.2020.09.113"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_e2",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_e2",
+          "target": [
+            {
+              "reference": "PlanDefinition/WCM_PPD_art_v2",
+              "display": "decision_body"
+            }
+          ],
+          "recorded": "2023-06-15T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "review",
+                "display": "D"
+              }
+            ],
+            "text": "approved"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Three-body deployment approval (post-2022-08 revise)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "month"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "internal:AI_Governance_Committee_memo"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:task-WCM_PPD_e2",
+        "resource": {
+          "resourceType": "Task",
+          "id": "task-WCM_PPD_e2",
+          "status": "completed",
+          "intent": "order",
+          "code": {
+            "text": "Governance / IRB / FDA Review"
+          },
+          "businessStatus": {
+            "text": "approved"
+          },
+          "authoredOn": "2023-06-15",
+          "basedOn": [
+            {
+              "reference": "Provenance/WCM_PPD_e2"
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_e3",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_e3",
+          "target": [
+            {
+              "reference": "PlanDefinition/WCM_PPD_art_v2",
+              "display": "subject"
+            },
+            {
+              "reference": "Location/WCM_PPD_site",
+              "display": "site"
+            }
+          ],
+          "recorded": "2024-11-15T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "deploy_or_start",
+                "display": "D"
+              }
+            ],
+            "text": "deployed"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Epic EHR production deploy at NYP Lower Manhattan"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "month"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "Zhang et al. AMIA Summits 2024"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_reg",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_reg",
+          "target": [
+            {
+              "reference": "ResearchStudy/WCM_PPD_eval",
+              "display": "registry_record"
+            }
+          ],
+          "recorded": "2025-02-15T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "register",
+                "display": "D"
+              }
+            ],
+            "text": "registered"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "ClinicalTrials.gov registration"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "month"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://clinicaltrials.gov/study/NCT06818734"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_e4",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_e4",
+          "target": [
+            {
+              "reference": "Basic/WCM_PPD_REF",
+              "display": "cycle"
+            }
+          ],
+          "recorded": "1900-01-01T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "evaluation_end",
+                "display": "-"
+              }
+            ],
+            "text": ""
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Ongoing trial (through April 2028)"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "-"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": ""
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://doi.org/10.1136/bmjopen-2025-114571"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_e5",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_e5",
+          "target": [
+            {
+              "reference": "DocumentReference/WCM_PPD_pub",
+              "display": "evidence"
+            }
+          ],
+          "recorded": "2026-05-18T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "disseminate",
+                "display": "D"
+              }
+            ],
+            "text": "protocol_published"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "BMJ Open protocol publication date"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "day"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "https://doi.org/10.1136/bmjopen-2025-114571"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      },
+      {
+        "fullUrl": "urn:uuid:WCM_PPD_e6",
+        "resource": {
+          "resourceType": "Provenance",
+          "id": "WCM_PPD_e6",
+          "target": [
+            {
+              "reference": "PlanDefinition/WCM_PPD_art_v2",
+              "display": "subject"
+            }
+          ],
+          "recorded": "2022-09-15T00:00:00Z",
+          "activity": {
+            "coding": [
+              {
+                "system": "urn:lhs:learning-cycle-event",
+                "code": "reassess",
+                "display": "D"
+              }
+            ],
+            "text": "revised"
+          },
+          "agent": [
+            {
+              "who": {
+                "display": "Fairness-through-blindness revision v1->v2"
+              }
+            }
+          ],
+          "extension": [
+            {
+              "url": "urn:lhs:status_code",
+              "valueCode": "D"
+            },
+            {
+              "url": "urn:lhs:date_precision",
+              "valueString": "month"
+            },
+            {
+              "url": "urn:lhs:source_url",
+              "valueUrl": "Liu et al. JAMIA 2024"
+            },
+            {
+              "url": "urn:lhs:is_extension",
+              "valueInteger": 0
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

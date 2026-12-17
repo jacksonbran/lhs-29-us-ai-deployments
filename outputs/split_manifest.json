@@ -1,0 +1,61 @@
+{
+  "pipeline_version": "v1.0.0-locked",
+  "random_seed": 2026,
+  "generated_utc": "2026-12-17T20:17:11Z",
+  "thresholds": {
+    "event_recall_min": 0.85,
+    "interval_within_30d_min": 0.8,
+    "interval_tolerance_days": 30,
+    "schema_core_fit_min": 0.95,
+    "schema_max_new_types": 2,
+    "schema_last_k_zero_new": 5
+  },
+  "dev_paper_ids": [
+    "G40_004",
+    "G40_007",
+    "G40_019",
+    "G40_020",
+    "G40_022",
+    "G40_025",
+    "G40_026",
+    "G40_051",
+    "G40_064",
+    "G40_073"
+  ],
+  "held_out_paper_ids": [
+    "G40_001",
+    "G40_008",
+    "G40_011",
+    "G40_012",
+    "G40_016",
+    "G40_024",
+    "G40_031",
+    "G40_033",
+    "G40_046",
+    "G40_049",
+    "G40_053",
+    "G40_058",
+    "G40_067",
+    "G40_070",
+    "G40_076",
+    "G40_086",
+    "G40_090",
+    "G40_096",
+    "G40_101"
+  ],
+  "stratification_counts": {
+    "high": {
+      "dev": 3,
+      "held_out": 7
+    },
+    "low": {
+      "dev": 1,
+      "held_out": 0
+    },
+    "medium": {
+      "dev": 6,
+      "held_out": 12
+    }
+  },
+  "sha256_lock_hash": "ab23851bb4f171bd814e33be8b12c9929b222bdc4ee1b33a9e5a1c77cf796aae"
+}
